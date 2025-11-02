@@ -1,0 +1,130 @@
+.contenedor-principal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.mision-vision-title{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    font-size: 21px;
+    justify-content: center;
+    align-items: center;
+}
+
+.mision-vision-title img{
+    width: 75%;
+    height: 11px;
+}
+
+.mision{
+    margin-top: 30px;
+    background-color: #fff;
+    padding: 10px 5px;
+    border-radius: 20px;
+        box-shadow: 2px 2px 16px #000;
+}
+
+.mision h2{
+    margin-left: 20px;
+    margin-bottom: 5px;
+    background-color: #b7282e;
+    width: max-content;
+    padding: 5px 10px;
+    color: #fff;
+    border-radius: 20px;
+}
+
+.mision-contenido{
+    width: 100%;
+    padding: 0 20px;
+    text-align: justify;
+    font-weight: 600;
+}
+
+.vision{
+    margin-top: 30px;
+    background-color: #fff;
+    padding: 10px 5px;
+    border-radius: 20px;
+        box-shadow: 2px 2px 16px #000;
+}
+
+.vision h2{
+    margin-left: 20px;
+    margin-bottom: 5px;
+    background-color: #b7282e;
+    width: max-content;
+    padding: 5px 10px;
+    color: #fff;
+    border-radius: 20px;
+}
+
+.vision-contenido{
+    width: 100%;
+    padding: 0 20px;
+    text-align: justify;
+    font-weight: 600;
+}
+
+@media (min-width: 800px){
+
+    .contenedor-principal{
+        flex-direction: row;
+        justify-content: space-evenly;
+        padding: 10px 7px;
+
+    }
+    .mision-vision-title{
+        justify-content: center;
+        align-items: center;
+    }
+
+    .mision-vision-title img{
+        width: 30%;
+        height: 10px;
+    }
+
+    .mision{
+        width: 50%;
+        margin-right: 5px;
+        border-radius: 20px;
+        box-shadow: 2px 2px 16px #000;
+    }
+
+    .titulo-mision{
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .titulo-mision h2{
+        margin: 0;
+        margin-bottom: 5px;
+    }
+
+    .vision{
+        width: 50%;
+        margin-left: 5px;
+        border-radius: 20px;
+        box-shadow: 2px 2px 16px #000;
+    }
+
+    .titulo-vision{
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .titulo-vision h2{
+        margin: 0;
+        margin-bottom: 5px;
+    }
+}

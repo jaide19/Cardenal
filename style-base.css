@@ -1,0 +1,601 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Montserrat;
+    background-color: #d9d9d9;
+}
+
+/*HEADER Y MENU NAV*/
+
+#check_ventana-modal{
+        display: none;
+    }
+
+.header_info-contenedor {
+    background-color: #b7282e;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    height: auto;
+    min-height: 60px;
+    min-width: 100px;
+    flex-wrap: wrap;
+}
+
+.header_info-lista {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    width: 100%;
+    align-items: center;
+    justify-content: space-around;
+    font-weight: 800;
+    color: #fff;
+    font-size: 20px;
+}
+
+.iconos_redes {
+    display: flex;
+    width: 30%;
+    height: auto;
+    justify-content: space-between;
+}
+
+.iconos_redes ul {
+    display: flex;
+    list-style: none;
+}
+
+.iconos_redes ul li {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.ubicacion-header {
+    display: flex;
+    width: 70%;
+    justify-content: flex-end;
+    align-items: center;
+    padding-left: 50px;
+}
+
+.header-ubicacion {
+    color: #b7282e;
+    background-color: #fff;
+    padding: 5px 10px 5px 10px;
+    border-radius: 70px;
+}
+
+.header-ubicacion a {
+    text-decoration: none;
+    color: #b7282e;
+}
+
+.header-ubicacion-telefono {
+    color: #b7282e;
+    background-color: #fff;
+    padding: 5px 10px 5px 10px;
+    border-radius: 70px;
+}
+
+.header-ubicacion-telefono a {
+    text-decoration: none;
+    color: #b7282e;
+}
+
+.header-ubicacion-telefono{
+    display: flex;
+}
+
+.header-ubicacion-computadora{
+    display: none;
+}
+
+.header {
+    display: flex;
+    position: sticky;
+    z-index: 30;
+    top: 0;
+    background-color: #fff;
+    box-shadow: 2px 2px 4px #ec979b;
+}
+
+.boton-menu {
+    color: #b7282e;
+    font-size: 3rem;
+    font-weight: 800;
+    position: absolute;
+    right: 10px;
+    margin-top: 10px;
+}
+
+#check {
+    display: none;
+}
+
+.header_navbar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    right: 1px;
+    z-index: 20;
+    background-color: #d9d9d9;
+    height: 100vh;
+    width: 70%;
+    top: 80px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+    box-shadow: -2px 3px 10px #000e;
+}
+
+.lista-navbar {
+    list-style: none;
+    display: inline-block;
+    flex-direction: column;
+    ;
+}
+
+.lista-navbar .item-navbar {
+    padding: px 0 5px 0;
+    border-radius: 0 10px 10px 0;
+    width: fit-content;
+    margin-bottom: 15px;
+}
+
+
+.item-navbar a:hover {
+    color: #fff;
+    background-color: #b7282e;
+    border-radius: 10px;
+}
+
+.item-index {
+    background-color: #b7282e;
+    width: 30%;
+}
+
+.item-index label {
+    color: #fff;
+}
+
+.item-navbar a {
+    text-decoration: none;
+    color: black;
+    padding: 0 15px 0 15px;
+}
+
+#check:checked~.header_navbar {
+    display: flex;
+}
+
+.header_logo {
+    max-width: 100px;
+    width: 64px;
+    margin: 10px 20px;
+}
+
+/*SUB MENU*/
+
+.inicio {
+    display: flex;
+    font-size: 28px;
+}
+
+.nosotros {
+    display: flex;
+    font-size: 28px;
+}
+
+.pop-menu-Nosotros {
+    display: none;
+    justify-content: start;
+    text-align: justify;
+    margin-top: 10px;
+    margin-left: 45px;
+    font-size: 21px;
+    width: 100%;
+}
+
+.pop-menu-Nosotros ul li {
+    list-style: none;
+    padding: 5px;
+}
+
+.pop-menu-Nosotros ul li:hover {
+    color: #fff;
+    background-color: #b7282e;
+    border-radius: 10px;
+}
+
+.colegio {
+    display: flex;
+    font-size: 28px;
+}
+
+
+.pop-menu-Colegio {
+    display: none;
+    justify-content: start;
+    text-align: justify;
+    margin-top: 10px;
+    margin-left: 45px;
+    font-size: 21px;
+    width: 100%;
+}
+
+.pop-menu-Colegio ul li {
+    list-style: none;
+    padding: 5px;
+}
+
+.pop-menu-Colegio ul li:hover {
+    color: #fff;
+    background-color: #b7282e;
+    border-radius: 10px;
+}
+
+#abrir-menu-nosotros {
+    display: none;
+}
+
+#abrir-menu-colegio {
+    display: none;
+}
+
+/*ABRIR SUB MENU*/
+#abrir-menu-nosotros:checked~.pop-menu-Nosotros {
+    display: flex;
+}
+
+#abrir-menu-colegio:checked~.pop-menu-Colegio {
+    display: flex;
+}
+
+.sub-item-index{
+    border-radius: 10px;
+    padding: 5px;
+    background-color: #b7282e;
+    color: #fff !important;
+}
+
+/*FIN HEADER Y MENU NAV*/
+
+/*QUERIES HEADER Y MENU NAV*/
+
+@media (min-width: 800px) {
+    .header-telefono {
+        display: inline-block;
+    }
+
+    .header-email {
+        display: inline;
+    }
+
+    .header-ubicacion-telefono{
+        display: none;
+    }
+
+    .header-ubicacion-computadora{
+        display: flex;
+    }
+
+    
+
+
+    .header_navbar {
+        display: inline-block;
+        position: static;
+        width: 100%;
+        height: auto;
+        right: 0;
+        background-color: #fff;
+        box-shadow: none;
+    }
+
+    .lista-navbar {
+        display: flex;
+        height: 100%;
+        flex-direction: row;
+        justify-content: flex-end;
+        align-items: center;
+        margin-right: 150px;
+        gap: 90px;
+    }
+
+
+    .lista-navbar .item-navbar {
+        margin: 0;
+    }
+
+    .lista-navbar .item-navbar {
+        border-radius: 10px;
+    }
+
+    .boton-menu {
+        display: none;
+    }
+
+    .nosotros {
+        position: relative;
+    }
+
+    .pop-menu-Nosotros {
+        position: absolute;
+        background-color: #fff;
+        border: 2px solid #b7282e;
+        border-radius: 10px;
+        width: max-content;
+        height: auto;
+        padding: 8px;
+        margin: 0;
+    }
+
+    .colegio {
+        position: relative;
+    }
+
+    .pop-menu-Colegio {
+        position: absolute;
+        background-color: #fff;
+        border: 2px solid #b7282e;
+        border-radius: 10px;
+        width: max-content;
+        height: auto;
+        padding: 8px;
+        margin: 0;
+    }
+
+    .nosotros:hover~.pop-menu-Nosotros {
+        display: flex;
+    }
+
+    .pop-menu-Nosotros:hover {
+        display: flex;
+    }
+
+    .colegio:hover~.pop-menu-Colegio {
+        display: flex;
+    }
+
+    .pop-menu-Colegio:hover {
+        display: flex;
+    }
+
+}
+
+
+
+/*FIN QUERIES HEADER Y MENU NAV*/
+
+/*VENTANA MODAL GOOGLE MAPS*/
+
+body {
+    position: relative;
+}
+
+.modal {
+    position: fixed;
+    z-index: 40;
+    background-color: #0009;
+    width: 100vw;
+    height: 100%;
+    border: none;
+}
+
+.modal_content {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 10px 20px;
+    width: 80%;
+    margin: auto;
+    margin-top: 50px;
+    position: relative;
+}
+
+.modal_title {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+#check_ventana-modal:not(:checked)~.modal {
+    display: none;
+}
+
+.modal__close-button {
+    background-color: #b7282e;
+    font-weight: 800;
+    font-size: 20px;
+    border-radius: 16px 0 0 16px;
+    color: #fff;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 9px 20px;
+}
+
+.mapa-modal{
+    border-radius: 16px;
+    box-shadow: 1px 2px 9px #000f;
+    margin-top: 10px;
+    width: 100%;
+}
+
+
+/*ICONO WHATSAPP*/
+
+.WhatsApp-icon {
+    width: 50px;
+    height: 50px;
+    background-image: url("icono-whatsaap.png");
+    background-size: cover;
+    position: fixed;
+    z-index: 40;
+    right: 10px;
+    bottom: 10px;
+}
+
+/*FOOTER*/
+.footer {
+    background-color: #b7282e;
+    color: #fff;
+    width: auto;
+    height: auto;
+    text-align: center;
+}
+
+.footer-lista {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.item-uno-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-lista li {
+    flex-basis: 29%;
+    flex-shrink: 0;
+}
+
+.footer-imagen {
+    width: 80px;
+    height: 75px;
+    max-width: 100%;
+    max-height: 100%;
+    margin-left: 5px;
+    background-color: #fff;
+    padding: 6px;
+    border-radius: 100%;
+}
+
+.item-uno-footer h2 {
+    font-size: 20px;
+    ;
+    font-weight: 600;
+}
+
+.footer-lista li:first-child {
+    margin-top: 20px;
+}
+
+.footer-lista li:nth-child(2) {
+    margin-top: 30px;
+}
+
+.footer-lista li:nth-child(3) {
+    margin-top: 30px;
+}
+
+.item-dos-footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer_imagen-ubicacion {
+    width: 80px;
+    height: 75px;
+    max-width: 100%;
+    max-height: 100%;
+    background-color: #fff;
+    padding: 3px;
+    border-radius: 100%;
+}
+
+.item-dos-footer h3 {
+    font-weight: 00;
+    font-size: 16px;
+    text-align: justify;
+    margin-left: 10px;
+}
+
+.item-tres-footer {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.horario {
+    text-align: justify;
+}
+
+.footer_imagen-linea {
+    width: 70%;
+    margin-left: 35px;
+}
+
+.imagen_telefono {
+    display: flex;
+    margin-top: 10px;
+}
+
+.imagen_telefono img {
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    border-radius: 36px;
+    padding: 2px;
+}
+
+.imagen_telefono p {
+    margin-left: 5px;
+    margin-top: 6px;
+}
+
+.imagen_correo {
+    display: flex;
+    margin-top: 10px;
+}
+
+.imagen_correo img {
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    border-radius: 36px;
+    padding: 2px;
+}
+
+.imagen_correo p {
+    margin-left: 5px;
+    margin-top: 4px;
+}
+
+/*FIN FOOTER*/
+
+/*QUERIES FOOTER*/
+
+@media (min-width: 800px) {
+
+    .footer-lista {
+        flex-direction: row;
+    }
+
+    .item-tres-footer h3 {
+        font-weight: 700;
+        font-size: 16px;
+        text-align: left;
+        margin-left: 10px;
+    }
+
+    .footer_imagen-linea {
+        width: 50%;
+        margin: 0;
+
+    }
+
+}
